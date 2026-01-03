@@ -1,0 +1,21 @@
+import React from 'react'
+
+const Middleimg = (props) => {
+    return (
+        <div className='flex flex-col h-1/3 items-center justify-center'>
+            <div className=' h-1/4 flex items-center justify-center '>
+                <img className='h-full' src="https://gallery.yopriceville.com/downloadfullsize/send/14008" alt="" />
+            </div>
+            <div className=' items-center justify-center '>
+                <h1 className='text-4xl text-gray-200 font-bold'>{console.log(props)}</h1>
+                </div>
+                <div className=' items-center justify-center '>
+                <h2 className='text-gray-200'>Haryana, India</h2>
+                
+            </div>
+
+        </div>
+    )
+}
+
+export default Middleimg
