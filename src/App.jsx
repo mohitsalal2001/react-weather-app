@@ -1,30 +1,29 @@
-import React, { useEffect, useState } from 'react'
 import Box from './components/Box'
-import axios from 'axios'
+import { useState } from 'react'
+import axios from "axios";
 
 const App = () => {
 
-  const [data, setdata] = useState('')
+  const [temperature, setTemperature] = useState('--')
+  const [city, setCity] = useState('')
+  const [humidity, setHumidity] = useState('--')
+  const [wind, setWind] = useState('--')
+  
 
-  const getData = async() => {
-    const response = await axios.get('https://api.open-meteo.com/v1/forecast?latitude=52.52&longitude=13.41&hourly=temperature_2m')
-   
-  }
 
-  useEffect(() => {
-    getData();
-  }, []);
 
-  useEffect(() => {
-    if (data) {
-      console.log(data)
-    }
-  }, [data])
 
   return (
-    <div>
-      <Box data={data} />
-    </div>
+    <div> 
+      <Box  temperature = {temperature}
+             city = {city} 
+             humidity = {humidity}
+             wind= {wind}
+             setTemperature = {setTemperature}
+             setCity = {setCity}
+             setHumidity = {setHumidity} 
+             setWind = {setWind}/>
+    </div> 
     
   )
 }
